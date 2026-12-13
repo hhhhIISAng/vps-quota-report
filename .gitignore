@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+# Saved live-panel responses and personal expected files stay local.
+*.local.json
+expected.local.json
